@@ -1,0 +1,14 @@
+{
+  "name": "northwind-e2e",
+  "version": "1.0.0",
+  "description": "E2E test suite for Northwind Goods",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.44.0"
+  }
+}
